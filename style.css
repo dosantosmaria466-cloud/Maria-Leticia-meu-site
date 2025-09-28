@@ -1,0 +1,405 @@
+/*Estilo Geral*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    background-color: #000;
+    height: 100vh;
+}
+
+.interface {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+.flex{
+    display: flex;
+}
+
+.btn-contato button {
+    padding: 10px 40px;
+    font-size: 18px;
+    font-weight: 600;
+    background-color: #cb6ce6;
+    border: 0;
+    border-radius: 30px;
+    cursor: pointer;
+}
+h2.titulo{
+color: #fff;
+font-size: 38px;
+text-align: center;
+}
+h2.titulo span{
+    color: #cb6ce6;
+}
+button:hover{
+    box-shadow: 0px 0px 8px #cc6ce6;
+    transform: scale(1.05);
+}
+/* ESTILO DO CABEÇALHO */
+header {
+    padding: 40px 4%;
+}
+
+header>.interface {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header a {
+    color: #7d7d7d;
+    text-decoration: none;
+    display: inline-block;
+    transition: .2s;
+}
+header a:hover{
+color: #fff;
+transform: scaleX(1.05);
+}
+
+header nav ul {
+    list-style-type: none;
+}
+
+header nav ul li {
+    display: inline-block;
+    padding: 0 40px;
+}
+
+/* TOPO DO SITE */
+section.topo-do-site{
+padding: 40px 4%;
+}
+section.topo-do-site .flex{
+    align-items: center;
+    justify-content: center;
+    gap: 90px;
+}
+.topo-do-site h1{
+    color: #fff;
+    font-size: 40px;
+}
+.topo-do-site .txt-topo-site p{
+    color: #fff;
+    margin: 40px 0;
+    font-size: 18px;
+    
+}
+/* ESTILO DOS MEUS PROJETOS */
+section.meus-projetos{
+    padding: 40px 4%;
+}
+
+section.meus-projetos .flex{
+gap: 60px;
+}
+.meus-projetos .Projetos-box{
+    color: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    border: 2px solid #cc6ce6;
+    margin-top: 45px;
+}
+
+.meus-projetos .Projetos-box i{
+    font-size: 70px;
+    color: #cb6ce6;
+}
+.meus-projetos .Projetos-box p{
+    font-size: 22px;
+    
+}
+.meus-projetos .Projetos-box h3{
+    font-size: 28px;
+    margin: 15px 0;
+    
+}
+.Projetos-box img {
+    width: 100%;
+    max-height: 200px;      
+    object-fit: cover;      
+    border-radius: 8px;     
+    margin-bottom: 15px;    
+}
+/* ESTILO DO SOBRE */
+section.sobre{
+    padding: 80px 4%;
+    margin-bottom: 50px;
+}
+.sobre .txt-sobre{
+color: #ffffff;
+
+}
+.sobre .txt-sobre .flex{
+ align-items: center;   
+ gap: 90px;
+}
+.sobre .flex {
+    display: flex;
+    justify-content: center;  
+    align-items: center;      
+    gap: 60px;                
+}
+.sobre .txt-sobre h2 {
+    margin-bottom: 20px;  
+    font-size: 30px;
+    
+}
+.sobre .txt-sobre h2 span{
+    color: #cb6ce6;
+    display: block;
+}
+.txt-sobre {
+    max-width: 600px;         
+    text-align: justify;       
+}
+.sobre .txt-sobre p{
+    margin: 20px 0;
+}
+.sobre .txt-sobre .btn-social button{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    background-color: #cb6ce6;
+    font-size: 25px;
+    cursor: pointer;
+    margin: 0 8px;
+transition: .2s;
+}
+/* FORMACAO & EXPERIENCIA */
+.formacao h2.titulo {
+    margin-bottom: 50px;   
+}
+.experiencia h2.titulo{
+    margin-bottom: 50px;
+}
+
+section.formacao {
+    padding: 80px 4%;
+    background: linear-gradient(135deg, #1a1a1a 0%, #2c2c2c 100%);
+}
+
+.formacao .flex {
+    flex-direction: column;       
+    gap: 40px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.card-formacao {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background-color: rgba(255,255,255,0.06);
+    border-left: 6px solid #cb6ce6;   
+    padding: 30px 40px;
+    border-radius: 16px;
+    color: #fff;
+    transition: 0.3s ease;
+}
+
+.card-formacao:hover {
+    transform: translateY(-6px);
+    background-color: rgba(255,255,255,0.1);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.card-formacao i {
+    font-size: 40px;
+    color: #cb6ce6;
+}
+
+.card-formacao h3 {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.card-formacao p {
+    font-size: 16px;
+    color: #ddd;
+    line-height: 1.6;
+}
+
+.interface .titulo{
+    margin-bottom: 50px;
+}
+/* === ESTILO EXPERIÊNCIA === */
+section.experiencia {
+    padding: 80px 4%;
+    background: #000; 
+}
+
+.experiencia .flex {
+    flex-direction: column;
+    gap: 40px;
+    max-width: 850px;
+    margin: 0 auto;
+    position: relative;
+}
+
+
+.experiencia .flex::before {
+    content: "";
+    position: absolute;
+    left: 20px;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: #cb6ce6;
+    border-radius: 4px;
+}
+
+
+.item-experiencia {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding-left: 60px; 
+    position: relative;
+    color: #fff;
+}
+
+.item-experiencia::before {
+    content: "";
+    position: absolute;
+    left: 10px;
+    top: 12px;
+    width: 20px;
+    height: 20px;
+    background: #cb6ce6;
+    border-radius: 50%;
+    box-shadow: 0 0 8px #cb6ce6;
+}
+
+.item-experiencia i {
+    font-size: 36px;
+    color: #cb6ce6;
+    flex-shrink: 0;
+}
+
+.item-experiencia h3 {
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.item-experiencia span {
+    display: block;
+    font-size: 15px;
+    color: #bbb;
+    margin-bottom: 10px;
+}
+
+.item-experiencia p {
+    font-size: 16px;
+    color: #ddd;
+    line-height: 1.6;
+}
+
+/* CONTATO */
+section.contato {
+    padding: 80px 4%;
+}
+.contato .flex {
+    gap: 60px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+}
+.form-contato {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 350px;
+}
+.form-contato input,
+.form-contato textarea {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+.form-contato button {
+    padding: 12px;
+    font-size: 18px;
+    font-weight: 600;
+    background-color: #cb6ce6;
+    color: #fff;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: .2s;
+}
+.form-contato button:hover {
+    box-shadow: 0 0 8px #cc6ce6;
+    transform: scale(1.05);
+}
+.info-contato {
+    color: #fff;
+    font-size: 18px;
+}
+.info-contato p {
+    margin-bottom: 15px;
+}
+.info-contato i {
+    color: #cb6ce6;
+    margin-right: 8px;
+}
+ .info-contato h2{
+    margin-bottom: 50px;
+ }
+ .contato .titulo{
+    margin-bottom: 50px;
+ }
+ 
+ /* RESPONSIVIDADE */
+@media (max-width: 768px) {
+  .flex {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+  h1 {
+    font-size: 28px;
+  }
+  h2.titulo {
+    font-size: 24px;
+  }
+
+
+  .form-contato {
+    width: 100%;
+    max-width: 350px;
+  }
+
+  
+  header nav ul li {
+    padding: 10px;
+    display: block;
+    text-align: center;
+  }
+}
+@media (max-width: 768px) {
+  header > .interface {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .btn-contato {
+    margin-top: 10px;
+  }
+}
